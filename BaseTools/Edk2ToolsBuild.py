@@ -7,6 +7,9 @@
 #
 # SPDX-License-Identifier: BSD-2-Clause-Patent
 ##
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 import logging
